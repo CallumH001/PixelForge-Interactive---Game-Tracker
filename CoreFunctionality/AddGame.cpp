@@ -1,4 +1,7 @@
-#include "GameStorage.h"
+//AddGame.cpp
+
+#include "../GameStorage.h"
+#include "../ExternalFiles/csvController.h"
 #include <iostream>
 #include <string>
 using namespace std;
@@ -15,11 +18,11 @@ Please enter the name of the game to add:
         cin.ignore(); //Prevents the getline from reading the \n from the previous input
         getline(cin,gameName);
 
-        GameStorage:games 
-
-
-
-
-
+        csvController::write(gameName);
+        cout << R"(
+========================================
+Game Added.
+========================================
+)";
         return gameName;
 }

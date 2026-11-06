@@ -3,8 +3,9 @@
 #include "GameStorage.h"
 
 int main(){
-
+    
     GameStorage Library1; //Creates a Library to store games
+    while (true) { 
     int selection = Library1.displayMenu();
     if (selection == 1) {
         Library1.addGame();
@@ -22,5 +23,6 @@ int main(){
         Library1.removeGame();
     }
     
-    return 0;
+}
+
 }
