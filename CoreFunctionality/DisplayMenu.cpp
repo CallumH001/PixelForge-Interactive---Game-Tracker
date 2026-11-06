@@ -1,0 +1,25 @@
+#include "GameStorage.h"
+#include <iostream>
+#include <string>
+using namespace std;
+
+//Display menu presents the user with options allowing them to select what they want to do.
+int GameStorage::displayMenu() {
+
+    int selection = 0;
+    cout << R"(
+=================================================================
+PixelForge Interactive - Game Collection Tracker
+=================================================================
+1. Add a new game
+2. View game library
+3. Search for a game
+4. Update game information
+5. Remove a game from the collection
+
+Please enter your selection:
+)";
+
+cin >> selection;
+    return selection;
+}

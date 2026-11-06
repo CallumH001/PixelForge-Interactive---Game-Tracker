@@ -10,7 +10,7 @@ private:
 
 public:
     int displayMenu();
-    void addGame();
+    std::string addGame();
     void viewGames();
     void removeGame();
     void searchGame();
