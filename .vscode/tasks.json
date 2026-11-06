@@ -1,0 +1,33 @@
+
+{
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "Build PixelForge",
+            "command": "/usr/bin/clang++",
+            "args": [
+                "-std=c++17",
+                "-isysroot",
+                "/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk",
+                "-fcolor-diagnostics",
+                "-fansi-escape-codes",
+                "-g",
+                "${workspaceFolder}/Main.cpp",
+                "${workspaceFolder}/GameStorage.cpp",
+                "-o",
+                "${workspaceFolder}/Main"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ],
+    "version": "2.0.0"
+}
