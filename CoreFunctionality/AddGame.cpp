@@ -19,10 +19,9 @@ Please enter the name of the game to add:
         getline(cin,gameName);
 
         csvController::write(gameName);
-        cout << R"(
-========================================
-Game Added.
-========================================
-)";
+        cout << "======================================== \n";
+        cout << gameName << " Added.\n";
+        cout << "========================================\n";
+
         return gameName;
 }

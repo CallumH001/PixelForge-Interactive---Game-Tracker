@@ -13,6 +13,7 @@ int GameStorage::displayMenu() {
 =================================================================
 PixelForge Interactive - Game Collection Tracker
 =================================================================
+0. End Program
 1. Add a new game
 2. View game library
 3. Search for a game
