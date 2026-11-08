@@ -65,7 +65,9 @@ namespace csvController {
         */
          while(getline(file,line)) { 
             if (line == oldText){ //Changes the old game name to the new game name
-                newSave = newSave + updatedText + "\n";
+                if (updatedText != ""){//Used for the RemoveGame method as if the updatedText is blank it shouldnt be included
+                    newSave = newSave + updatedText + "\n";
+                }
             }
             else{ //Keeps the game the same
                 newSave = newSave + line + "\n";
@@ -76,8 +78,13 @@ namespace csvController {
         ofstream newFile("games.csv"); //Open document in write mode
         newFile << newSave; // Overwrites everything currently in the file with "newSave"
         newFile.close();
-
-        cout << oldText << " has now been updated to " << updatedText;
+        if (updatedText != ""){
+            cout << oldText << " has now been updated to " << updatedText << ".";
+        }
+        else {
+            cout << oldText << " has now been deleted.";
+        }
+            
 
     }
 }
