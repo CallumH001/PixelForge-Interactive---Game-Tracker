@@ -8,6 +8,7 @@
 namespace csvController {
     void write(std::string value);
     void printGames();
+    void searchGame(std::string value);
 }
 
 #endif

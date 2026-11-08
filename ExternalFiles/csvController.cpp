@@ -25,10 +25,29 @@ namespace csvController {
         while(getline(file,line)) {
             cout << line << ", ";
         }
+        file.close();
     }
 
-    void searchGames(){
+    void searchGame(string value){
+        
+        ifstream file("games.csv");
+        int index = -1;
+        string line;
 
+        while(getline(file,line)) {
+            if (line == value) {
+                index = index + 1;
+                cout << value << " has been found at index " << index << ".";
+            }
+            else{
+                index = index + 1;
+            }
+        }
+        if (index == -1) {
+            cout << value << " was not found.";
+        }
+
+        file.close();
     }
 
     void UpdateGames(string previous, string updated){
