@@ -29,21 +29,24 @@ namespace csvController {
     }
 
     void searchGame(string value){
+        //cout <<"DEBUG Search Started";
         
         ifstream file("games.csv");
         int index = -1;
+        bool found = false;
         string line;
 
         while(getline(file,line)) {
             if (line == value) {
                 index = index + 1;
+                found = true;
                 cout << value << " has been found at index " << index << ".";
             }
             else{
                 index = index + 1;
             }
         }
-        if (index == -1) {
+        if (found == false) {
             cout << value << " was not found.";
         }
 
