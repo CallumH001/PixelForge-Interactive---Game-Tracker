@@ -5,5 +5,5 @@
 using namespace std;
 
 void GameStorage::removeGame() {
-    // Your search code
+    
 }

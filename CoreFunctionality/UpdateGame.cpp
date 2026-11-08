@@ -5,5 +5,5 @@
 using namespace std;
 
 void GameStorage::updateGame() {
-    // Your search code
+    
 }
