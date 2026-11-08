@@ -10,7 +10,7 @@ int main(){
 
     //End Program
     if (selection == 0) { 
-        return false;
+        break;
     }
     //Add Game
     if (selection == 1) {

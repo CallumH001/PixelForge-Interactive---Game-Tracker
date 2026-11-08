@@ -26,4 +26,12 @@ namespace csvController {
             cout << line << ", ";
         }
     }
+
+    void searchGames(){
+
+    }
+
+    void UpdateGames(string previous, string updated){
+        
+    }
 }

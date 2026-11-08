@@ -6,5 +6,12 @@ using namespace std;
 
 
 void GameStorage::viewGames(){
-cout << "2";
-}
+    cout << R"(
+    ========================================
+    Printing Games Saved…
+    ========================================
+    Games Saved:
+    )";
+    csvController::printGames();
+    cout << "\n";
+    }
