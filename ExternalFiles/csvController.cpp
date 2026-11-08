@@ -16,4 +16,14 @@ namespace csvController {
         file.close();
 
     }
+
+    void printGames() {
+        ifstream file("games.csv");
+
+        string line;
+
+        while(getline(file,line)) {
+            cout << line << ", ";
+        }
+    }
 }

@@ -33,6 +33,7 @@ int main(){
         Library1.removeGame();
     }
     
-}
 
+}
+return 0;
 }
