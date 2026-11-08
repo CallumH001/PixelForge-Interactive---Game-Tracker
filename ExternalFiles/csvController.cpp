@@ -53,7 +53,31 @@ namespace csvController {
         file.close();
     }
 
-    void UpdateGames(string previous, string updated){
-        
+    void updateGame(string oldText, string updatedText){
+        ifstream file("games.csv");  //Opens in read mode
+
+         string line;
+         string newSave = ""; //Variable to store the new contents of the csv file
+
+        /*Loops through the old file copying everything from the old file, 
+        when the wanted line is reached instead of adding the old value to "newSave",
+        the "updatedText" is added istead, removing the "oldText" from the csv file
+        */
+         while(getline(file,line)) { 
+            if (line == oldText){ //Changes the old game name to the new game name
+                newSave = newSave + updatedText + "\n";
+            }
+            else{ //Keeps the game the same
+                newSave = newSave + line + "\n";
+            }
+        }
+        file.close();
+
+        ofstream newFile("games.csv"); //Open document in write mode
+        newFile << newSave; // Overwrites everything currently in the file with "newSave"
+        newFile.close();
+
+        cout << oldText << " has now been updated to " << updatedText;
+
     }
 }
