@@ -60,10 +60,8 @@ namespace csvController {
 
     void updateGame(string oldText, string updatedText){
         ifstream file("games.csv");  //Opens in read mode
-
          string line;
          string newSave = ""; //Variable to store the new contents of the csv file
-
          bool changeMade = false;
         /*The while loop loops through the old file copying the previous line into the new file, 
         when the wanted line is reached instead of adding the old value to "newSave",
@@ -92,7 +90,6 @@ namespace csvController {
             else {
                 cout << oldText << " could not be found and so no changes were made.";
             }
-            
         }
         else { //This will run when an item is being deleted
             if (changeMade == true) { //Ensures the user is aware if a change was successful or not
@@ -101,9 +98,6 @@ namespace csvController {
             else {
                 cout << oldText << " could not be found, no changes have been made.";
             }
-            
         }
-            
-
     }
 }
