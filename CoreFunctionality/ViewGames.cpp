@@ -12,6 +12,6 @@ void GameStorage::viewGames(){
     ========================================
     Games Saved:
     )";
-    csvController::printGames();
+    csvController::printGames(); //Calls the csv controller printGames method
     cout << "\n";
     }

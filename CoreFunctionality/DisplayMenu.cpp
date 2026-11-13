@@ -5,7 +5,7 @@
 #include <string>
 using namespace std;
 
-//Display menu presents the user with options allowing them to select what they want to do.
+//Display menu presents the user with options allowing them to select what they want to do with the game tracker.
 int GameStorage::displayMenu() {
 
     int selection = 0;
@@ -23,6 +23,6 @@ PixelForge Interactive - Game Collection Tracker
 Please enter your selection:
 )";
 
-cin >> selection;
+cin >> selection; //Returns what the user has selected
     return selection;
 }

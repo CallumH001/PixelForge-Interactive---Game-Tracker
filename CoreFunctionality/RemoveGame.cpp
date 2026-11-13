@@ -15,5 +15,5 @@ Please enter the name of the game you want to remove:
 )";
     cin.ignore(); //Prevents the getline from reading the \n from the previous input
     getline(cin,wantedGame);
-    csvController::updateGame(wantedGame, "");
+    csvController::updateGame(wantedGame, "");//Calls the csv controller to remove the wanted game
 }

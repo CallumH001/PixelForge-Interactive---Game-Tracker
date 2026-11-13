@@ -1,5 +1,6 @@
 //csvController.h
-
+//This is the header file for csvController containing the class and its methods
+//include guards - prevents the header file from being included more than once when the program is compiled
 #ifndef CSVCONTROLLER_H
 #define CSVCONTROLLER_H
 

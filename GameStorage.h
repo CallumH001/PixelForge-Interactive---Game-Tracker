@@ -1,7 +1,5 @@
 //GameStorage.h
-
-#pragma once //Prevents the file being used multiple times during comilation
-
+//This header file is used to declare the GameStorage class and its methods to be used in Main.cpp
 #include <string>
 
 class GameStorage {
