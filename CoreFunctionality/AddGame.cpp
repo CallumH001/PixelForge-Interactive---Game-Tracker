@@ -17,10 +17,18 @@ Adding new game…
 Please enter the name of the game to add:
 )";
         cin.ignore(); //Prevents the getline from reading the previous output as an input
-        getline(cin,gameName); // getline takes text currently on the latest terminal line and assigns it to gameName
-        
-        //DEBUG cout << gameName;
 
+        bool length = true;
+        while (length){
+                getline(cin,gameName); // getline takes text currently on the latest terminal line and assigns it to gameName
+                if (gameName.length() <= 30){
+                     length = false   ;
+                }
+                else{
+                        cout << "Name too long, it must be under 30 characters. Please try again:";
+                }
+        }        
+        //DEBUG cout << gameName;
         csvController::write(gameName); //Pass user input to the csv controller
         cout << "======================================== \n";
         cout << gameName << " Added.\n";
