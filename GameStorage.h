@@ -3,6 +3,7 @@
 #include <string>
 
 class GameStorage {
+    //Public methods allow for these methods to be accessed from anywhere in the program
 public:
     int displayMenu();
     std::string addGame();

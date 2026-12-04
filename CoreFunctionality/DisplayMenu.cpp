@@ -8,7 +8,10 @@ using namespace std;
 //Display menu presents the user with options allowing them to select what they want to do with the game tracker.
 int GameStorage::displayMenu() {
 
+    //Variable to store the user selection
     int selection = 0;
+
+    //User interface
     cout << R"(
 =================================================================
 PixelForge Interactive - Game Collection Tracker
@@ -23,6 +26,9 @@ PixelForge Interactive - Game Collection Tracker
 Please enter your selection:
 )";
 
-cin >> selection; //Returns what the user has selected
+//Assignes the user input to selection
+cin >> selection; 
+
+    //Returns what the user has selected
     return selection;
 }
